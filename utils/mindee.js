@@ -2,7 +2,7 @@ const mindee = require('mindee');
 require('dotenv').config();
 
 const mindeeClient = new mindee.ClientV2({ 
-  apiKey: process.env.MINDEE_API_KEY 
+  apiKey: process.env.MINDEE_V2_API_KEY 
 });
 
 const PASSPORT_MODEL_ID = process.env.PASSPORT_MODEL_ID;
